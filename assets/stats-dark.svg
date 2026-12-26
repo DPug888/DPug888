@@ -49,9 +49,9 @@
   <text class="mono" x="36" y="198" font-size="9.5" fill="#94a3b8">across own repos</text>
   <rect x="226" y="140" width="192" height="66" rx="10" fill="#0f162d" stroke="#26335c" stroke-width="1"/>
   <rect x="226" y="152" width="3" height="42" rx="1.5" fill="#f472b6"/>
-  <text class="mono" x="240" y="160" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.9">ORIGINAL REPOS</text>
-  <text class="sans" x="240" y="184" font-size="23" font-weight="800" fill="#f1f5f9">22</text>
-  <text class="mono" x="240" y="198" font-size="9.5" fill="#94a3b8">non-fork builds</text>
+  <text class="mono" x="240" y="160" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="0.9">CONTRIBUTIONS</text>
+  <text class="sans" x="240" y="184" font-size="23" font-weight="800" fill="#f1f5f9">152</text>
+  <text class="mono" x="240" y="198" font-size="9.5" fill="#94a3b8">8 PRs · 6 issues</text>
   <line x1="22" y1="220" x2="418" y2="220" stroke="#26335c" stroke-width="0.8" stroke-opacity="0.7"/>
   <text class="mono" x="24" y="235" font-size="9.5" fill="#64748b">auto-updated via GitHub Actions</text>
   <text class="mono" x="416" y="235" text-anchor="end" font-size="9.5" fill="#64748b">sync 2026-12-26</text>
