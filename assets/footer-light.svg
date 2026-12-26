@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 84" width="900" height="84" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#0891b2" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0891b2" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fc">
+      <rect x="0" y="0" width="900" height="84" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    @keyframes drift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-18px); }
+    }
+    .w1 { animation: drift 7s ease-in-out infinite; }
+    .w2 { animation: drift 9s ease-in-out infinite reverse; }
+  </style>
+  <g clip-path="url(#fc)">
+    <rect x="0" y="0" width="900" height="84" fill="#eef2ff"/>
+    <path class="w1" d="M-20,44 Q140,12 310,44 T640,44 T960,44 L960,90 L-20,90 Z" fill="url(#wave1)"/>
+    <path class="w2" d="M-20,56 Q160,28 340,56 T700,56 T960,56 L960,90 L-20,90 Z" fill="url(#wave2)"/>
+    <path d="M-20,44 Q140,12 310,44 T640,44 T960,44" fill="none" stroke="url(#lineGrad)" stroke-width="1.4"/>
+    <text class="mono" x="450" y="64" text-anchor="middle" font-size="11.5" fill="#1e1b4b" font-weight="600" letter-spacing="1.4">BUILD · LEARN · SHIP · REPEAT</text>
+  </g>
+</svg>
